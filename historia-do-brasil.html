@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>História do Brasil</title>
+  <link rel="stylesheet" href="estiloPre_historia.css">
+</head>
+<body>
+
+<header>
+  <h1>HISTÓRIA EM FOCO</h1>
+  <div class="menu-dropdown">
+    <button class="menu-btn" onclick="toggleMenu()">Menu ▼</button>
+    <div class="menu-links" id="menuLinks" style="display:none;">
+      <a href="inicio.html">Início</a>
+      <a href="conteudos.html">Conteúdos</a>
+      <a href="equipe.html">Equipe</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <h2>História do Brasil</h2>
+  <p>A História do Brasil começa antes da chegada dos portugueses, com a presença de diversos povos indígenas que habitavam o território há milhares de anos, com línguas, costumes e modos de vida próprios.</p>
+  
+  <p>Em 1500, Pedro Álvares Cabral chegou ao Brasil, marcando o início da colonização portuguesa. No início, a exploração foi limitada ao pau-brasil, mas a partir de 1530 teve início a colonização efetiva, com a criação das capitanias hereditárias e o uso do trabalho escravo.</p>
+
+  <p>Durante o período colonial, a economia foi baseada na produção de açúcar, mineração e, posteriormente, café. A sociedade era marcada por grandes desigualdades e forte presença da Igreja Católica.</p>
+
+  <p>Em 1822, Dom Pedro I declarou a independência do Brasil, dando início ao período imperial. O Império teve dois reinados e foi marcado por conflitos como a Guerra do Paraguai, além da abolição da escravidão em 1888.</p>
+
+  <p>Em 1889, a monarquia foi derrubada e a República foi proclamada. Desde então, o país passou por diferentes fases: República Velha, Era Vargas, Ditadura Militar e Nova República, iniciada com a Constituição de 1988.</p>
+
+  <p>Atualmente, o Brasil é uma república democrática, marcada por desafios sociais, políticos e econômicos, mas também por uma rica diversidade cultural e histórica.</p>
+
+  <div class="imagens">
+    <img src="imagem_bra.jpeg" alt="Pintura da independência do Brasil">
+  </div>
+  <p style="text-align: center;">A independência do Brasil encerrou o período Colonial e deu início ao período Imperial."</p>
+
+</main>
+
+<footer>
+  <div>
+    <strong>Trabalho de Autoria Web</strong><br>
+    <img src="logo IFRN.png" alt="Logo IFRN" class="logo-ifrn">
+  </div>
+  <div>
+    <strong>Professor:</strong><br>
+    Marcelo Figueiredo Barbosa Júnior
+  </div>
+  <div>
+    <strong>Equipe:</strong><br>
+    Ávilla Jaylle de Souza Ferreira,<br>
+    Carlos André Campelo de Araújo,<br>
+    Maria Jainara Da Silva Filho.
+  </div>
+  <div>
+    <strong>Referências:</strong><br>
+     <a href="https://brasilescola.uol.com.br/historiag/pre-historia.htm">Pré-História</a><br />
+        <a href="https://brasilescola.uol.com.br/historiag/civilizacoes.htm">Civilizações</a><br />
+        <a href="https://brasilescola.uol.com.br/historiag/idade-media.htm">Idade Média</a><br />
+        <a href="https://brasilescola.uol.com.br/o-que-e/historia/o-que-e-idade-moderna.htm">Idade Moderna</a><br />
+        <a href="https://brasilescola.uol.com.br/historiag/idade-contemporanea.htm">Idade Contemporânea</a><br />
+        <a href="https://brasilescola.uol.com.br/historiab">Mais história</a>
+  </div>
+</footer>
+
+ <!-- Script para funcionar o menu dropdown -->
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('menuLinks');
+      if (menu.style.display === 'block') {
+        menu.style.display = 'none';
+      } else {
+        menu.style.display = 'block';
+      }
+    }
+  </script>
+</body>
+</html>

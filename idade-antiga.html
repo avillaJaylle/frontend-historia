@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo_idadeAntiga.css" />
+    <title>Idade Antiga</title>
+</head>
+<body>
+    <header>
+        <h1>HISTÓRIA EM FOCO</h1>
+        <div class="menu-dropdown"></div>
+        <button class="menu-btn" onclick="toggleMenu()">Menu ▼</button>
+    <div class="menu-links" id="menuLinks" style="display:none;">
+      <a href="inicio.html">Início</a>
+      <a href="conteudos.html">Conteúdos</a>
+      <a href="equipe.html">Equipe</a>
+    </div>
+  </div>
+</header>
+<main>
+<h2>Idade Antiga</h2>
+<p>A Idade Antiga foi um período histórico que correspondeu de 3000 a.C. até 476 d.C. aproximadamente.
+Na Antiguidade, surgiram as primeiras civilizações complexas, ocorreu a invenção da escrita e grandes avanços culturais e tecnológicos.</p>
+
+<p>Mesopotâmia, Egito, Vale do Indo, China e Grécia são algumas das principais civilizações da Idade Antiga.
+A Idade Antiga também foi caracterizada pela formação de Estados e grandes impérios, como o Império Babilônico, o Império Assírio e o Império Persa.</p>
+
+<p>A Antiguidade Clássica abrangeu o período histórico de Grécia e Roma, no qual houve contribuições fundamentais para a filosofia, ciência, arte e política, com influências duradouras no mundo ocidental.<p>
+
+<p>A Antiguidade Oriental incluiu civilizações como Mesopotâmia, Egito, Pérsia, Índia e China, conhecidas por suas contribuições únicas para a história mundial, incluindo avanços na escrita, governança, ciência, e religião.</p>
+
+<div class="imagens">
+    <img src="idade_antiga1.jpeg" alt="Foto do Coliseu">
+    <img src="idade_antiga2.jpeg" alt="Foto das Pirâmides">
+  </div>
+</main>
+<footer>
+  <div>
+    <strong>Trabalho de Autoria Web</strong><br>
+    <img src="logo IFRN.png" alt="Logo IFRN" class="logo-ifrn">
+  </div>
+  <div>
+    <strong>Professor:</strong><br>
+    Marcelo Figueiredo Barbosa Júnior
+  </div>
+  <div>
+    <strong>Equipe:</strong><br>
+    Ávilla Jaylle de Souza Ferreira,<br>
+    Carlos André Campelo de Araújo,<br>
+    Maria Jainara Da Silva Filho.
+  </div>
+  <div>
+    <strong>Referências:</strong><br>
+     <a href="https://brasilescola.uol.com.br/historiag/pre-historia.htm">Pré-História</a><br />
+        <a href="https://brasilescola.uol.com.br/historiag/civilizacoes.htm">Civilizações</a><br />
+        <a href="https://brasilescola.uol.com.br/historiag/idade-media.htm">Idade Média</a><br />
+        <a href="https://brasilescola.uol.com.br/o-que-e/historia/o-que-e-idade-moderna.htm">Idade Moderna</a><br />
+        <a href="https://brasilescola.uol.com.br/historiag/idade-contemporanea.htm">Idade Contemporânea</a><br />
+        <a href="https://brasilescola.uol.com.br/historiab">Mais história</a>
+  </div>
+</footer>
+ <!-- Script para funcionar o menu dropdown -->
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('menuLinks');
+      if (menu.style.display === 'block') {
+        menu.style.display = 'none';
+      } else {
+        menu.style.display = 'block';
+      }
+    }
+  </script>
+</body>
+</html>

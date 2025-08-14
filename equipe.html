@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Pré-História - História em Foco</title>
+  <link rel="stylesheet" href="estiloPre_historia.css">
+</head>
+<body>
+
+<header>
+  <h1>HISTÓRIA EM FOCO</h1>
+  <div class="menu-dropdown">
+    <button class="menu-btn" onclick="toggleMenu()">Menu ▼</button>
+    <div class="menu-links" id="menuLinks" style="display:none;">
+      <a href="inicio.html">Início</a>
+      <a href="conteudos.html">Conteúdos</a>
+      <a href="equipe.html">Equipe</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  
+  <h2 style="text-align: center;">Equipe</h2>
+    
+    <div class="membro-equipe">
+        <img src="av.png" alt="foto de Ávilla" class="imagem-redonda">
+        
+    </div>
+    <p style="text-align: center;">Ávilla Jaylle de Souza Ferreira</p>
+    <div class="membro-equipe">
+        <img src="ca.png" alt="foto de Carlos" class="imagem-redonda">
+        
+    </div>
+    <p style="text-align: center;">Carlos André Campelo de Araújo </p>
+    <div class="membro-equipe">
+        <img src="ja.png" alt="foto de Jainara" class="imagem-redonda">
+        
+    </div>
+    <p style="text-align: center;">Maria Jainara Da Silva Filho</p>
+</main>
+
+<footer>
+  <div>
+    <strong>Trabalho de Autoria Web</strong><br>
+    <img src="logo IFRN.png" alt="Logo IFRN" class="logo-ifrn">
+  </div>
+  <div>
+    <strong>Professor:</strong><br>
+    Marcelo Figueiredo Barbosa Júnior
+  </div>
+  <div>
+    <strong>Equipe:</strong><br>
+    Ávilla Jaylle de Souza Ferreira,<br>
+    Carlos André Campelo de Araújo,<br>
+    Maria Jainara Da Silva Filho.
+  </div>
+  <div>
+    <strong>Referências:</strong><br>
+     <a href="https://brasilescola.uol.com.br/historiag/pre-historia.htm">Pré-História</a><br />
+        <a href="https://brasilescola.uol.com.br/historiag/civilizacoes.htm">Civilizações</a><br />
+        <a href="https://brasilescola.uol.com.br/historiag/idade-media.htm">Idade Média</a><br />
+        <a href="https://brasilescola.uol.com.br/o-que-e/historia/o-que-e-idade-moderna.htm">Idade Moderna</a><br />
+        <a href="https://brasilescola.uol.com.br/historiag/idade-contemporanea.htm">Idade Contemporânea</a><br />
+        <a href="https://brasilescola.uol.com.br/historiab">Mais história</a>
+  </div>
+</footer>
+
+ <!-- Script para funcionar o menu dropdown -->
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('menuLinks');
+      if (menu.style.display === 'block') {
+        menu.style.display = 'none';
+      } else {
+        menu.style.display = 'block';
+      }
+    }
+  </script>
+</body>
+</html>

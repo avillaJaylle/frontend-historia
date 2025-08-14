@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo_Conteudo.css" />
+    <title>Conteúdos</title>
+</head>
+<body>
+    <header class="topo">
+        <div class="barra-topo">
+            <span class="logo-pequena">HISTÓRIA EM FOCO</span>
+            <div class="menu-dropdown">
+                <button class="menu-btn" onclick="toggleMenu()">Menu ▼</button>
+                <div class="menu-links" id="menuLinks" style="display:none;">
+                    <a href="inicio.html">Início</a>
+                    <a href="conteudos.html">Conteúdos</a>
+                    <a href="equipe.html">Equipe</a>
+                </div>
+            </div>
+        </div>
+
+    <!-- Fundo atrás dos botões -->
+    <section class="fundo-botoes">
+        <h2 class="titulo-secao">Conteúdos</h2>
+        <main class="botoes-container">
+            <a href="pre-historia.html">
+                <img src="botão_pre-historia.png" alt="Pré-História">
+            </a>
+            <a href="idade-antiga.html">
+                <img src="botão_idadeAntiga.png" alt="Idade Antiga">
+            </a>
+            <a href="idade-media.html">
+                <img src="botão_idadeMédia.png" alt="Idade Média">
+            </a>
+            <a href="idade-moderna.html">
+                <img src="botão_idadeModerna.png" alt="Idade Moderna">
+            </a>
+            <a href="idade-contemporanea.html">
+                <img src="botão_idadeContemporania.png" alt="Idade Contemporânea">
+            </a>
+            <a href="historia-do-brasil.html">
+                <img src="botão_historiadoBrasil.png" alt="História do Brasil">
+            </a>
+        </main>
+    </section>
+
+<footer>
+    <div class="rodape">
+      <div class="coluna">
+        <p><strong>Trabalho de Autoria Web</strong></p>
+        <img src="logo IFRN.png" alt="Logo IFRN" class="logo-ifrn" />
+      </div>
+      <div class="coluna">
+        <p><strong>Professor:</strong><br />Marcelo Figueiredo Barbosa Júnior</p>
+      </div>
+      <div class="coluna">
+        <p><strong>Equipe:</strong><br />
+          Ávilla Jaylle de Souza Ferreira,<br />
+          Carlos André Campelo de Araújo,<br />
+          Maria Jainara Da Silva Filho.
+        </p>
+      </div>
+      <div class="coluna">
+        <p><strong>Referências:</strong></p>
+        <a href="https://brasilescola.uol.com.br/historiag/pre-historia.htm">Pré-História</a><br />
+        <a href="https://brasilescola.uol.com.br/historiag/civilizacoes.htm">Civilizações</a><br />
+        <a href="https://brasilescola.uol.com.br/historiag/idade-media.htm">Idade Média</a><br />
+        <a href="https://brasilescola.uol.com.br/o-que-e/historia/o-que-e-idade-moderna.htm">Idade Moderna</a><br />
+        <a href="https://brasilescola.uol.com.br/historiag/idade-contemporanea.htm">Idade Contemporânea</a><br />
+        <a href="https://brasilescola.uol.com.br/historiab">Mais história</a>
+      </div>
+    </div>
+</footer>
+
+  <!-- Script para funcionar o menu dropdown -->
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('menuLinks');
+      if (menu.style.display === 'block') {
+        menu.style.display = 'none';
+      } else {
+        menu.style.display = 'block';
+      }
+    }
+  </script>
+</body>
+</html>
+

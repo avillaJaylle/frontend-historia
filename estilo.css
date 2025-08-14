@@ -1,0 +1,159 @@
+body {
+    margin: 0;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    background-color: #e5e5e5;
+}
+
+.topo {
+    position: relative;
+    text-align: center;
+}
+
+.barra-topo {
+    background-color: #90c290;
+    padding: 30px 40px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-pequena {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #000;
+}
+
+.menu {
+    font-size: 1.5em;    
+    font-weight: bold;
+    color: #000;
+    cursor: pointer;
+}
+
+.imagem-banner {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.titulo-central {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #333;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px 30px;
+    border-radius: 10px;
+}
+
+.titulo-central h1 {
+    margin: 0;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.titulo-central p {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+footer {
+    background-color: #90c290;
+    padding: 20px;
+}
+
+.rodape {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    color: #000;
+}
+
+.coluna {
+    font-size: 14px;
+}
+
+.logo-ifrn {
+    width: 180px;
+    margin-top: 1em;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* Estilos para menu dropdown */
+
+.menu-dropdown {
+    position: relative;
+    display: inline-block; /* botão na linha */
+}
+
+.menu-btn {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    width: 120px;
+    text-align: center;
+}
+
+.menu-links {
+    display: none;
+    position: absolute;
+    left: 0;
+    width: 120px; /* mesmo valor do botão */
+    background-color: white;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+    z-index: 1;
+    margin-top: 5px;
+    padding: 0;
+    border-radius: 3px;
+    text-align: center;
+}
+
+.menu-links a {
+     display: block;
+    color: black;
+    padding: 10px 0;
+    text-decoration: none;
+}
+
+.menu-links a:hover {
+    background-color: #ddd;
+}
+
+.imagem-redonda {
+    width: 200px;  /* Largura da imagem */
+    height: 200px; /* Altura da imagem */
+    border-radius: 50%; /* O segredo para deixar a imagem redonda */
+    object-fit: cover; /* Garante que a imagem preencha o espaço sem ser distorcida */
+}
+/* Seu código CSS existente para a imagem redonda */
+.imagem-redonda {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Novo CSS para centralizar a imagem e o texto */
+.membro-equipe {
+    text-align: center;
+    margin-bottom: 20px; /* Adiciona um espaço entre os membros da equipe */
+}
+
+/* Centralize o título da equipe para manter a consistência */
+main h2 {
+    text-align: center;
+}

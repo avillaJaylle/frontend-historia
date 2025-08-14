@@ -1,0 +1,230 @@
+body {
+    margin: 0;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    background-color: #e5e5e5;
+}
+
+.titulo-secao {
+    text-align: center;
+    color: white;
+    font-size: 36px;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    font-weight: bold;
+}  
+
+.topo {
+    position: relative;
+    text-align: center;
+}
+
+.barra-topo {
+    background-color: #90c290;
+    padding: 30px 40px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-pequena {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #000;
+}
+
+.menu {
+    font-size: 1.5em;    
+    font-weight: bold;
+    color: #000;
+    cursor: pointer;
+}
+
+.imagem-banner {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.titulo-central {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #333;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px 30px;
+    border-radius: 10px;
+}
+
+.titulo-central h1 {
+    margin: 0;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.titulo-central p {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+footer {
+    background-color: #90c290;
+    padding: 20px;
+}
+
+.rodape {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    color: #000;
+}
+
+.coluna {
+    font-size: 14px;
+}
+
+.logo-ifrn {
+    width: 180px;
+    margin-top: 1em;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Estilos para menu dropdown */
+
+.menu-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.menu-btn {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    width: 120px;
+    text-align: center;
+}
+
+.menu-links {
+    display: none;
+    position: absolute;
+    left: 0;
+    width: 120px;
+    background-color: white;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+    z-index: 1;
+    margin-top: 5px;
+    padding: 0;
+    border-radius: 3px;
+    text-align: center;
+}
+
+.menu-links a {
+    display: block;
+    color: black;
+    padding: 10px 0;
+    text-decoration: none;
+}
+
+.menu-links a:hover {
+    background-color: #ddd;
+}
+
+/* Estilos para imagem clicável da Pré-História */
+.conteudo-principal {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.botao-conteudo {
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s;
+}
+
+.botao-conteudo:hover {
+    transform: scale(1.05);
+}
+
+/*  Estilos adicionados para os blocos interativos */
+
+.grade-conteudos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin: 50px auto;
+    max-width: 1200px;
+}
+
+.bloco-conteudo {
+    width: 300px;
+    height: 160px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    position: relative;
+    text-decoration: none;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease;
+}
+
+.bloco-conteudo:hover {
+    transform: scale(1.05);
+}
+
+.bloco-conteudo span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+/* == Colocar os botoes 3 cima e 3 embaixo == */
+
+.botoes-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin: 50px auto;
+    max-width: 1000px;
+}
+
+.botoes-container a img {
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+}
+
+.botoes-container a img:hover {
+    transform: scale(1.05);
+}
+
+/* == Fundo atrás da seção de botões == */
+
+.fundo-botoes {
+    background-image: url('fundo.png'); /*  fundo.png */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 60px 0;
+}

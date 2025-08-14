@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+     <meta charset="UTF-8">
+  <title>Idade Média</title>
+  <link rel="stylesheet" href="estilo_idadeMedia.css">
+</head>
+<body>
+    <header>
+  <h1>HISTÓRIA EM FOCO</h1>
+  <div class="menu-dropdown">
+    <button class="menu-btn" onclick="toggleMenu()">Menu ▼</button>
+    <div class="menu-links" id="menuLinks" style="display:none;">
+      <a href="inicio.html">Início</a>
+      <a href="conteudos.html">Conteúdos</a>
+      <a href="equipe.html">Equipe</a>
+    </div>
+  </div>
+</header>
+<main>
+    <h2>Idade Média</h2>
+    <p>A Idade Média foi muito longa e, logicamente, impactada por diferentes acontecimentos importantes para a história humana. A Idade Média, em si, é fruto do fim do Império Romano do Ocidente, após o qual uma série de reinos germânicos estabeleceu-se na Europa Ocidental.</p>
+
+<p>caso mais simbólico foi o dos francos, povo germânico que se estabeleceu na Gália e formou um reino governado, primeiro, pelos merovíngios e, depois, pelos carolíngios. Estes foram a primeira grande dinastia a governar um reino na Europa, e, por meio de Carlos Magno, seu principal rei, formaram um império com um território bastante vasto.</p>
+
+<p>surgimento do islamismo no século VII marcou um rompimento do Ocidente com o Oriente, sobretudo quando os muçulmanos conquistaram a Península Ibérica. O avanço muçulmano na Europa só foi interrompido por Carlos Martel, em 732. Séculos depois, a Igreja Católica encontrou na guerra contra os muçulmanos uma forma de estender sua riqueza até o Oriente.</p>
+  <div class="imagens">
+    <img src="idade_media1.jpeg" alt="Imagem de cavaleiros">
+    <img src="idade_media2.jpeg" alt="Imagem de pessoas na Idade Média">
+  </div>
+</main>
+<footer>
+  <div>
+    <strong>Trabalho de Autoria Web</strong><br>
+    <img src="logo IFRN.png" alt="Logo IFRN" class="logo-ifrn">
+  </div>
+  <div>
+    <strong>Professor:</strong><br>
+    Marcelo Figueiredo Barbosa Júnior
+  </div>
+  <div>
+    <strong>Equipe:</strong><br>
+    Ávilla Jaylle de Souza Ferreira,<br>
+    Carlos André Campelo de Araújo,<br>
+    Maria Jainara Da Silva Filho.
+  </div>
+  <div>
+    <strong>Referências:</strong><br>
+     <a href="https://brasilescola.uol.com.br/historiag/pre-historia.htm">Pré-História</a><br />
+        <a href="https://brasilescola.uol.com.br/historiag/civilizacoes.htm">Civilizações</a><br />
+        <a href="https://brasilescola.uol.com.br/historiag/idade-media.htm">Idade Média</a><br />
+        <a href="https://brasilescola.uol.com.br/o-que-e/historia/o-que-e-idade-moderna.htm">Idade Moderna</a><br />
+        <a href="https://brasilescola.uol.com.br/historiag/idade-contemporanea.htm">Idade Contemporânea</a><br />
+        <a href="https://brasilescola.uol.com.br/historiab">Mais história</a>
+  </div>
+</footer>
+ <!-- Script para funcionar o menu dropdown -->
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('menuLinks');
+      if (menu.style.display === 'block') {
+        menu.style.display = 'none';
+      } else {
+        menu.style.display = 'block';
+      }
+    }
+  </script>
+    
+</body>
+</html>
